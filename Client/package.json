@@ -30,8 +30,8 @@
     "vite": "^3.2.4"
   },
   "scripts": {
-    "start": "vite --port 3000",
-    "build": "vite build"
+    "start": "node init && vite --port 3000",
+    "build": "node init && vite build"
   },
   "eslintConfig": {
     "extends": [

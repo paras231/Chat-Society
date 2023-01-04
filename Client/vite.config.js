@@ -6,4 +6,4 @@ export default defineConfig({
         react()
     ],
     publicDir: `${process.cwd()}/public`
-})
+});
